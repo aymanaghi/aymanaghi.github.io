@@ -9,12 +9,28 @@ Two static sites published from this repository with GitHub Pages:
 
 No framework and no build step: plain HTML, CSS and JavaScript. Push to `main` and GitHub Pages republishes in about a minute.
 
+## Laptop fund (`/laptop/`)
+
+A small personal motivation dashboard ("Operation ThinkPad") for saving up for a ThinkPad T16g Gen 3. It's not linked from the portfolio and is kept out of search engines (`noindex` + `robots.txt`).
+
+**Add a deposit:** edit `laptop/fund.json` (on github.com, the GitHub mobile app or locally) and add a line to `deposits`:
+
+```json
+"deposits": [
+  { "date": "2026-12-05", "amount": 200, "note": "K-Imports retainer" },
+  { "date": "2026-12-20", "amount": 50, "type": "out", "note": "Emergency" }
+]
+```
+
+Use `"type": "out"` for money taken back out. Change `goal` if the price changes. The page recalculates everything (total, % saved, parts unlocked, fun math) when it loads.
+
 ## Repository layout
 
 ```
 .
 ├── index.html, styles.css, main.js   # client-services site (root)
 ├── assets/                           # root site fonts, images, QR script
+├── laptop/                           # personal laptop-fund dashboard (index.html, fund.json, bee.png)
 ├── portfolio/
 │   ├── index.html                    # portfolio page (all content lives here)
 │   └── assets/
