@@ -164,6 +164,9 @@ h3{font-size:1.1rem;font-weight:600}
 .card p{font-size:.88rem;color:var(--muted);flex:1}
 .card .go{font:500 .78rem/1 var(--mono);color:var(--accent)}
 .card[hidden]{display:none}
+.card.wide{grid-column:span 2}
+.card .k .pill{padding:3px 7px;font-size:.68rem;margin-right:6px;vertical-align:1px}
+@media(max-width:580px){.card.wide{grid-column:auto}}
 @media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:580px){.grid{grid-template-columns:1fr}}
 

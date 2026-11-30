@@ -34,7 +34,7 @@ Sections appear in this order. The check script enforces it.
 
 1. **Hero** (`#top`): name, roles, intro, contact buttons, profile card, quick facts
 2. **Technical skills** (`#skills`): build-flow strip and six skill categories; every skill links to the project where it's used
-3. **Selected engineering projects** (`#projects`): K-Imports, Dubai Leads System, GTG Real Estate CRM, Telegram bots & integrations, Lebanon Vehicle Database Explorer, plus "More work on GitHub"
+3. **Selected engineering projects** (`#projects`): K-Imports, Dubai Leads System, GTG Real Estate CRM, Telegram bots & integrations, Lebanon Vehicle Database Explorer, plus "More client & open-source work" (including the live Nutre by Judy client website)
 4. **Professional experience** (`#experience`)
 5. **Case studies** (`#cases`)
 6. **How I work** (`#how`)
