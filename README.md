@@ -1,104 +1,59 @@
-# aymanaghi.github.io
+<a href="https://aymanaghi.github.io/"><img src="assets/stinger-automation.png" width="460" alt="Stinger Automation — Google profiles, ads, bots and workflows"></a>
 
-Two static sites published from this repository with GitHub Pages:
+[Services & pricing](https://aymanaghi.github.io/#offers) · [Selected work](https://aymanaghi.github.io/#work) · [Book a free audit](https://aymanaghi.github.io/#brief) · [Engineering portfolio](https://aymanaghi.github.io/portfolio/)
 
-| Path | What it is | Audience |
-|---|---|---|
-| [`/`](https://aymanaghi.github.io/) | **Stinger Automation**: services, pricing and bots for businesses | Clients |
-| [`/portfolio/`](https://aymanaghi.github.io/portfolio/) | **Ayman Naghi engineering portfolio**: skills, projects, experience, CV | Recruiters, employers, technical clients |
+I’m **Ayman Naghi**, also known as **Stinger**. I build software for businesses, from dealership inventory systems to Telegram bots that handle bookings.
 
-No framework and no build step: plain HTML, CSS and JavaScript. Push to `main` and GitHub Pages republishes in about a minute.
+## Two pages, one theme
 
-## Laptop fund (`/laptop/`)
+| Page | Where to edit |
+| --- | --- |
+| [Stinger Automation](https://aymanaghi.github.io/) | `index.html` for services, prices, projects, FAQs and the audit form. `styles.css` and `main.js` handle the layout and interactions. |
+| [Engineering portfolio](https://aymanaghi.github.io/portfolio/) | `portfolio/index.html` for skills, projects, experience and case studies. `portfolio/assets/portfolio.js` handles project filters and the printable CV. |
 
-A small personal motivation dashboard ("Operation ThinkPad") for saving up for a ThinkPad T16g Gen 3. It's not linked from the portfolio and is kept out of search engines (`noindex` + `robots.txt`).
+Both pages use the same dot-matrix lettering, red TrackPoint, ThinkPad icon and Beirut clock. The light or dark preference follows you between pages on the same device.
 
-**Add a deposit:** edit `laptop/fund.json` (on github.com, the GitHub mobile app or locally) and add a line to `deposits`:
+## Run locally
 
-```json
-"deposits": [
-  { "date": "2026-12-05", "amount": 200, "note": "K-Imports retainer" },
-  { "date": "2026-12-20", "amount": 50, "type": "out", "note": "Emergency" }
-]
-```
+From the repository root, run the following commands.
 
-Use `"type": "out"` for money taken back out. Change `goal` if the price changes. The page recalculates everything (total, % saved, parts unlocked, fun math) when it loads.
-
-## Repository layout
-
-```
-.
-├── index.html, styles.css, main.js   # client-services site (root)
-├── assets/                           # root site fonts, images, QR script
-├── laptop/                           # personal laptop-fund dashboard (index.html, fund.json, bee.png)
-├── portfolio/
-│   ├── index.html                    # portfolio page (all content lives here)
-│   └── assets/
-│       ├── portfolio.css             # design system + print (CV) stylesheet
-│       ├── portfolio.js              # project filters, CV print button, footer year
-│       ├── fonts/                    # self-hosted Geist + Geist Mono (OFL licence included)
-│       └── img/                      # avatar, favicon, apple-touch-icon, Open Graph image
-├── scripts/check_portfolio.py        # static checks (stdlib only)
-├── .github/workflows/portfolio-check.yml  # runs the checks on every push to portfolio/
-├── sitemap.xml, robots.txt
-└── .nojekyll                         # serve files as-is (no Jekyll processing)
-```
-
-## Portfolio: page structure
-
-Sections appear in this order. The check script enforces it.
-
-1. **Hero** (`#top`): name, roles, intro, contact buttons, profile card, quick facts
-2. **Technical skills** (`#skills`): build-flow strip and six skill categories; every skill links to the project where it's used
-3. **Selected engineering projects** (`#projects`): K-Imports, Dubai Leads System, GTG Real Estate CRM, Telegram bots & integrations, Lebanon Vehicle Database Explorer, plus "More client & open-source work" (including the live Nutre by Judy client website)
-4. **Professional experience** (`#experience`)
-5. **Case studies** (`#cases`)
-6. **How I work** (`#how`)
-7. **Education & certifications** (`#education`)
-8. **Contact** (`#contact`), including international availability for Germany, UAE, Lebanon and Georgia (Tbilisi) (`#coverage`)
-
-Each project has a descriptive anchor you can share directly, e.g. `/portfolio/#k-imports-vehicle-import-platform`, `#dubai-leads-system`, `#gtg-real-estate-crm`, `#telegram-bots-and-integrations` and `#lebanon-vehicle-database-explorer`.
-
-## Editing the portfolio
-
-- **Text and projects:** edit `portfolio/index.html`. Each project is an `<article class="project" id="...">` with Problem, Contribution, Architecture and Status blocks.
-- **Colours and spacing:** CSS variables at the top of `portfolio/assets/portfolio.css`.
-- **CV / PDF:** the "CV (PDF)" button prints the page with the `@media print` rules at the bottom of the CSS (light, compact layout).
-- **Social preview image:** `portfolio/assets/img/og-ayman-naghi.png` (1200×630). Regenerate it if your title changes.
-- **Content rule:** only real projects, clients and results. Mark work in progress as "In development".
-
-## SEO
-
-- Title, meta description, canonical URL, Open Graph and Twitter card tags in `portfolio/index.html`
-- Schema.org `ProfilePage` + `Person` JSON-LD (skills, languages, work locations, IBM credential, profile links)
-- `sitemap.xml` lists both pages; `robots.txt` allows everything except `/scripts/`
-- After changes, resubmit the sitemap in [Google Search Console](https://search.google.com/search-console)
-
-## Checks
-
-```bash
+```sh
 python3 scripts/check_portfolio.py portfolio/index.html
-```
-
-This verifies section order, internal anchors, local files (including fonts referenced in CSS), SEO tags, JSON-LD, image alt text, the required locations, no leftover placeholders, no secrets and no third-party runtime assets. The same check runs in GitHub Actions on every push that touches the portfolio.
-
-To preview locally (fonts need a web server, not `file://`):
-
-```bash
 python3 -m http.server 8000
-# open http://localhost:8000/portfolio/
 ```
 
-## Deployment
+Open [the homepage](http://localhost:8000/) or [the portfolio](http://localhost:8000/portfolio/). Both use plain HTML, CSS and JavaScript. GitHub Pages publishes the root of `main` directly.
 
-**GitHub Pages (current):** Settings → Pages → *Deploy from a branch* → `main` / root. Every push to `main` goes live.
+<details>
+<summary>Editing and release notes</summary>
 
-**Hostinger (optional alternative):** the portfolio is fully static, so no build is needed.
-1. hPanel → Websites → your domain → **File Manager** → open `public_html/`.
-2. Upload the *contents* of `portfolio/` (`index.html` and the `assets/` folder) into `public_html/`, or into `public_html/portfolio/` to keep the same URL path.
-3. Update the canonical URL, `og:url`, `og:image` and JSON-LD URLs in `index.html` to the new domain, and add the new URL to a `sitemap.xml` in `public_html/`.
-4. In hPanel → **SSL**, make sure SSL is active, then force HTTPS.
+### Services
 
-## Licences
+- Keep each quote link’s `data-need` value identical to its option in the brief form. The form opens a draft in the visitor’s email app.
+- Payment methods live in `main.js`. The browser generates QR codes locally with `assets/js/qrcode.js`. Check the network and address against the invoice after edits.
 
-Geist and Geist Mono fonts © Vercel, SIL Open Font License 1.1 (`portfolio/assets/fonts/OFL-Geist.txt`).
+### Portfolio
+
+- Keep project IDs stable so shared links like [K-Imports](https://aymanaghi.github.io/portfolio/#k-imports-vehicle-import-platform) still work. Label unfinished projects as in development.
+- The CV button opens the print dialog. Review the print layout in `portfolio/assets/portfolio.css` when changing the page structure.
+- GitHub Actions runs `scripts/check_portfolio.py` on portfolio changes. It checks section order, links, assets, metadata and structured data.
+
+### Shared assets
+
+- Edit the palette, typography and responsive navigation in `portfolio/assets/portfolio.css`. Both pages use `stinger.theme` in local storage and load their avatar and icons from `portfolio/assets/img/`.
+- After changing a versioned stylesheet or script, update its `?v=` value wherever it appears. Use the first eight characters of the Git blob ID, for example `git hash-object styles.css`.
+- Social previews use `assets/stinger-automation.png` and `portfolio/assets/img/stinger-portfolio.png`. Both are 1200 × 630.
+- To host the portfolio separately, upload the contents of `portfolio/` to the destination directory. Update the canonical, social preview and JSON-LD URLs, check the sitemap and enable HTTPS.
+
+</details>
+
+<details>
+<summary>Operation ThinkPad</summary>
+
+The separate dashboard in `laptop/` reads `laptop/fund.json` on load. Set the target with `goal`. Append a dated entry with an amount and optional note to `deposits`. Use `"type": "out"` for a withdrawal. The dashboard recalculates the total and progress automatically.
+
+The dashboard is unlisted but its files are public. Keep personal details out of the notes.
+
+</details>
+
+<img src="portfolio/assets/img/thinkpad.svg" alt="" width="28"> <samp>stinger@fedora</samp> · Geist and Geist Mono © Vercel, [SIL Open Font License 1.1](portfolio/assets/fonts/OFL-Geist.txt)

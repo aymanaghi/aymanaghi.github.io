@@ -3,22 +3,33 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Stinger Automation · Ayman Naghi · Google profiles, ads, bots &amp; automation</title>
+  <title>Stinger Automation — Google Ads, Bots &amp; Workflows | Ayman Naghi</title>
   <meta name="description" content="Ayman Naghi (Stinger) gets businesses found on Google, runs the ads that bring leads in, and builds the bots and AI workflows that handle everything after. Fixed prices, crypto-friendly payments." />
-  <meta name="theme-color" content="#0B0D11" />
-  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#0c0c0d" />
+  <meta name="color-scheme" content="dark light" />
   <link rel="canonical" href="https://aymanaghi.github.io/" />
-  <link rel="icon" type="image/png" href="favicon.png" />
-  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="icon" type="image/png" href="portfolio/assets/img/favicon-96.png?v=71286cb7" />
+  <link rel="apple-touch-icon" href="portfolio/assets/img/apple-touch-icon.png?v=b5651906" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Stinger Automation · get found, get leads, let bots do the rest" />
+  <meta property="og:title" content="Stinger Automation · Ayman Naghi" />
   <meta property="og:description" content="Google Business Profiles, ads, lead pipelines, AI workflows and bots for everything. Fixed prices, paid in USDT, SOL and more." />
   <meta property="og:url" content="https://aymanaghi.github.io/" />
-  <meta property="og:image" content="https://aymanaghi.github.io/assets/og.png" />
+  <meta property="og:image" content="https://aymanaghi.github.io/assets/stinger-automation.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@aymanaghi" />
-  <link rel="preload" href="assets/fonts/chakra-petch-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="styles.css" />
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Stinger Automation · Google profiles, ads, bots and workflows">
+  <meta name="twitter:image" content="https://aymanaghi.github.io/assets/stinger-automation.png">
+  <link rel="preload" href="portfolio/assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="portfolio/assets/fonts/GeistMono-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    try {
+      if (localStorage.getItem('stinger.theme') === 'light') document.documentElement.dataset.theme = 'light';
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="portfolio/assets/portfolio.css?v=3a871bee">
+  <link rel="stylesheet" href="styles.css?v=239b10c4">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -26,7 +37,7 @@
     "name": "Stinger Automation",
     "founder": { "@type": "Person", "name": "Ayman Naghi", "alternateName": "Stinger" },
     "url": "https://aymanaghi.github.io/",
-    "image": "https://aymanaghi.github.io/assets/stinger.png",
+    "image": "https://aymanaghi.github.io/portfolio/assets/img/stinger.png",
     "areaServed": "Worldwide",
     "description": "Google Business Profile management, Google and Meta ads, lead-generation pipelines, AI workflows, bots and trading bots.",
     "paymentAccepted": "USDT, USDC, Solana, Bitcoin, Ethereum, Binance Pay, Whish Money",
@@ -34,83 +45,124 @@
   }
   </script>
 </head>
-<body>
+<body class="services">
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="nav" id="top">
-    <div class="wrap nav__inner">
-      <a class="brand" href="#top" aria-label="Stinger Automation, home">
-        <img src="assets/stinger.png" width="36" height="36" alt="" />
-        <span>Stinger<b>Automation</b></span>
-      </a>
-      <nav class="nav__links" aria-label="Main">
-        <a href="#offers">Services</a>
-        <a href="#bots">Bots</a>
-        <a href="#work">Work</a>
-        <a href="#payments">Payments</a>
-        <a href="#faq">FAQ</a>
-      </nav>
-      <a class="btn btn--sm" href="#brief">Book a free audit</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Stinger Automation — back to top">
+      <img src="portfolio/assets/img/thinkpad.svg" alt="" width="34" height="26">
+      <span>stinger_</span>
+    </a>
+    <nav id="sections" aria-label="Sections">
+      <ul>
+        <li><a href="#offers">Services</a></li>
+        <li><a href="#bots">Bots</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#payments">Payments</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="portfolio/">Portfolio ↗</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button id="theme" class="icon-btn" type="button" aria-label="Light mode" aria-pressed="false" title="Toggle light mode" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path fill="currentColor" stroke="none" d="M12 3.5a8.5 8.5 0 0 0 0 17Z"/></svg>
+      </button>
+      <a class="btn sm" href="#brief">Free audit <span aria-hidden="true">↗</span></a>
+      <button id="menu" class="icon-btn" type="button" aria-expanded="false" aria-controls="sections" aria-label="Navigation menu" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9h18"/><path d="M3 15h18"/></svg>
+      </button>
     </div>
-  </header>
+  </div>
+</header>
 
   <main id="main">
-    <section class="hero">
-      <div class="wrap hero__grid">
-        <div class="hero__copy">
-          <p class="eyebrow"><span class="dot"></span> Available for new projects</p>
-          <h1>Automation that <span class="hl">pays for itself.</span></h1>
-          <p class="lead">I get your business found on Google, run the ads that bring customers in, and build the bots and AI workflows that handle everything after. Fixed prices, shipped in weeks, running 24/7 on accounts you own.</p>
-          <div class="cta-row">
-            <a class="btn" href="#brief">Book a free audit</a>
-            <a class="btn btn--ghost" href="#offers">See services</a>
-          </div>
-          <ul class="hero__facts" aria-label="Quick facts">
-            <li><b>Fixed price</b><span>quoted before we start</span></li>
-            <li><b>1–3 weeks</b><span>typical build time</span></li>
-            <li><b>Crypto-friendly</b><span>USDT, SOL, BTC &amp; more</span></li>
-          </ul>
-        </div>
-        <div class="hero__art">
-          <img src="assets/hive.svg" width="560" height="480" alt="A bee circling a glowing honeycomb" />
-        </div>
-      </div>
-      <div class="wrap stack" aria-label="Platforms and tools">
-        <span>Google Business Profile</span><span>Google Ads</span><span>Meta Ads</span><span>n8n</span><span>Claude API</span><span>Python</span><span>Telegram</span><span>WhatsApp</span><span>Discord</span><span>Google Sheets</span><span>HubSpot</span><span>Binance API</span><span>Solana</span><span>Linux</span>
-      </div>
-    </section>
-
-    <section class="section">
+    <section class="hero" id="top" aria-labelledby="brand-name">
       <div class="wrap">
-        <p class="kicker">// where the money leaks</p>
-        <h2>Customers can't find you. Your team does a robot's job.</h2>
-        <div class="pain">
-          <article><h3>Invisible on Google Maps</h3><p>People search "near me", find a competitor with better photos and more reviews, and call them instead.</p></article>
-          <article><h3>Ads that burn money</h3><p>Clicks with no tracking, and leads that sit in an inbox until they've already bought elsewhere.</p></article>
-          <article><h3>Lead research by hand</h3><p>Someone scrolls maps and directories, copies rows into a sheet, and it's stale by Friday.</p></article>
-          <article><h3>Copy-paste all day</h3><p>Forms, CRM, spreadsheets and chats that don't talk to each other, glued together by people.</p></article>
+        <div class="hero-grid">
+          <div class="prompt"><span class="trackpoint" aria-hidden="true"></span>stinger@fedora:~$ ./services</div>
+          <div class="identity">
+            <h1 id="brand-name"><span>Stinger Automation</span>
+              <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 264 66" aria-hidden="true" focusable="false">
+            <defs>
+              <!-- Dot grid: 4 units between centers, round caps form each dot. -->
+              <path id="A" d="M4 0h0M8 0h0M12 0h0 M0 4h0M16 4h0 M0 8h0M16 8h0 M0 12h0M4 12h0M8 12h0M12 12h0M16 12h0 M0 16h0M16 16h0 M0 20h0M16 20h0 M0 24h0M16 24h0"/>
+              <path id="Y" d="M0 0h0M16 0h0 M0 4h0M16 4h0 M4 8h0M12 8h0 M8 12h0 M8 16h0 M8 20h0 M8 24h0"/>
+              <path id="M" d="M0 0h0M16 0h0 M0 4h0M4 4h0M12 4h0M16 4h0 M0 8h0M8 8h0M16 8h0 M0 12h0M8 12h0M16 12h0 M0 16h0M16 16h0 M0 20h0M16 20h0 M0 24h0M16 24h0"/>
+              <path id="N" d="M0 0h0M16 0h0 M0 4h0M4 4h0M16 4h0 M0 8h0M4 8h0M16 8h0 M0 12h0M8 12h0M16 12h0 M0 16h0M12 16h0M16 16h0 M0 20h0M12 20h0M16 20h0 M0 24h0M16 24h0"/>
+              <path id="G" d="M4 0h0M8 0h0M12 0h0 M0 4h0M16 4h0 M0 8h0 M0 12h0M8 12h0M12 12h0M16 12h0 M0 16h0M16 16h0 M0 20h0M16 20h0 M4 24h0M8 24h0M12 24h0"/>
+              <path id="H" d="M0 0h0M16 0h0 M0 4h0M16 4h0 M0 8h0M16 8h0 M0 12h0M4 12h0M8 12h0M12 12h0M16 12h0 M0 16h0M16 16h0 M0 20h0M16 20h0 M0 24h0M16 24h0"/>
+              <path id="I" d="M0 0h0M4 0h0M8 0h0 M4 4h0 M4 8h0 M4 12h0 M4 16h0 M4 20h0 M0 24h0M4 24h0M8 24h0"/>
+              <path id="S" d="M4 0h0M8 0h0M12 0h0M16 0h0 M0 4h0 M0 8h0 M4 12h0M8 12h0M12 12h0 M16 16h0 M16 20h0 M0 24h0M4 24h0M8 24h0M12 24h0"/>
+              <path id="T" d="M0 0h0M4 0h0M8 0h0M12 0h0M16 0h0 M8 4h0 M8 8h0 M8 12h0 M8 16h0 M8 20h0 M8 24h0"/>
+              <path id="E" d="M0 0h0M4 0h0M8 0h0M12 0h0M16 0h0 M0 4h0 M0 8h0 M0 12h0M4 12h0M8 12h0M12 12h0 M0 16h0 M0 20h0 M0 24h0M4 24h0M8 24h0M12 24h0M16 24h0"/>
+              <path id="R" d="M0 0h0M4 0h0M8 0h0M12 0h0 M0 4h0M16 4h0 M0 8h0M16 8h0 M0 12h0M4 12h0M8 12h0M12 12h0 M0 16h0M8 16h0 M0 20h0M12 20h0 M0 24h0M16 24h0"/>
+              <path id="U" d="M0 0h0M16 0h0 M0 4h0M16 4h0 M0 8h0M16 8h0 M0 12h0M16 12h0 M0 16h0M16 16h0 M0 20h0M16 20h0 M4 24h0M8 24h0M12 24h0"/>
+              <path id="O" d="M4 0h0M8 0h0M12 0h0 M0 4h0M16 4h0 M0 8h0M16 8h0 M0 12h0M16 12h0 M0 16h0M16 16h0 M0 20h0M16 20h0 M4 24h0M8 24h0M12 24h0"/>
+            </defs>
+            <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3.55">
+              <use xlink:href="#S" x="2" y="2"/>
+              <use xlink:href="#T" x="30" y="2"/>
+              <use xlink:href="#I" x="58" y="2"/>
+              <use xlink:href="#N" x="78" y="2"/>
+              <use xlink:href="#G" x="106" y="2"/>
+              <use xlink:href="#E" x="134" y="2"/>
+              <use xlink:href="#R" x="162" y="2"/>
+              <use xlink:href="#A" x="2" y="40"/>
+              <use xlink:href="#U" x="30" y="40"/>
+              <use xlink:href="#T" x="58" y="40"/>
+              <use xlink:href="#O" x="86" y="40"/>
+              <use xlink:href="#M" x="114" y="40"/>
+              <use xlink:href="#A" x="142" y="40"/>
+              <use xlink:href="#T" x="170" y="40"/>
+              <use xlink:href="#I" x="198" y="40"/>
+              <use xlink:href="#O" x="218" y="40"/>
+              <use xlink:href="#N" x="246" y="40"/>
+            </g>
+          </svg>
+            </h1>
+            <p class="intro">I’m <a class="lnk" href="#about">Ayman Naghi</a>. I manage Google Business Profiles and ads. I build bots that answer questions, book appointments and update your CRM.</p>
+            <div class="cta">
+              <a class="btn primary" href="#brief">Book a free audit <span aria-hidden="true">↗</span></a>
+              <a class="btn btn--ghost" href="#offers">Services &amp; pricing <span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
+          <a class="dial" href="https://github.com/aymanaghi" aria-label="Stinger on GitHub" target="_blank" rel="noopener">
+            <img src="portfolio/assets/img/stinger.png" width="1254" height="1254" alt="Stinger in white dots with a red dot over the i">
+            <svg viewBox="0 0 260 260" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round">
+              <circle cx="130" cy="130" r="124" pathLength="60" stroke-dasharray=".01 .99" stroke-width="3"/>
+              <circle cx="130" cy="130" r="124" pathLength="12" stroke-dasharray=".01 .99" stroke-width="5"/>
+              <circle id="minute" cx="130" cy="6" r="4.6" fill="var(--red)" stroke="none"/>
+            </svg>
+          </a>
+          <a class="clock" href="https://time.is/Beirut" target="_blank" rel="noopener" aria-label="Local time in Beirut">Beirut <time id="beirut">UTC+2/+3</time></a>
+        </div>
+        <div class="quick">
+          <a href="#brief">Available for new projects</a>
+          <a href="#offers">Fixed pricing</a>
+          <a href="#process">Typical build · 1–3 weeks</a>
+          <a href="#payments">Crypto accepted</a>
         </div>
       </div>
     </section>
 
     <section class="section section--alt" id="offers">
       <div class="wrap">
-        <p class="kicker">// services</p>
-        <h2>Pick the problem. I'll build the machine.</h2>
-        <p class="sub">Every project starts with a free 30-minute audit and ends with a fixed quote. No hourly meter running.</p>
+        <h2><span class="index" aria-hidden="true">01</span>Services &amp; pricing</h2>
+        <p class="sub">We start with a free 30-minute call. You get a fixed quote before work begins.</p>
 
-        <h3 class="group">01 · Get found &amp; get leads</h3>
+        <h3 class="group">Local search &amp; leads</h3>
         <div class="offers">
           <article class="offer">
             <h3>Google Business Profile</h3>
             <p class="price">from <b>$250</b><small>/month</small></p>
-            <p>Show up when locals search. I set up, verify and optimize your profile, then keep it active so Google keeps ranking it.</p>
+            <p>I set up and maintain your listing so local customers can find your location, hours and services.</p>
             <ul><li>Setup, verification, categories &amp; services</li><li>Weekly posts, photos &amp; offers</li><li>Review replies + automatic review requests</li><li>Monthly calls, directions &amp; views report</li></ul>
           </article>
           <article class="offer">
             <h3>Google &amp; Meta Ads</h3>
             <p class="price">from <b>$500</b><small>/month + ad spend</small></p>
-            <p>Campaigns that bring buyers, not just clicks. Every lead is tracked and sent straight to your phone or CRM so nobody waits.</p>
+            <p>I track calls and form submissions, then send new leads straight to your phone or CRM.</p>
             <ul><li>Search, Maps &amp; Meta campaigns</li><li>Conversion tracking set up properly</li><li>Instant lead alerts to Telegram / WhatsApp</li><li>Weekly optimization, monthly report</li></ul>
           </article>
           <article class="offer offer--feature">
@@ -122,25 +174,25 @@
           </article>
         </div>
 
-        <h3 class="group">02 · Automate everything after</h3>
+        <h3 class="group">Workflows &amp; bots</h3>
         <div class="offers">
           <article class="offer">
             <h3>AI Workflow Build</h3>
             <p class="price">from <b>$2,500</b></p>
-            <p>n8n + Claude workflows for the thinking work: personalized outreach, inbox triage, document processing, weekly reports.</p>
+            <p>I use n8n and Claude to sort emails, process documents, draft outreach and prepare weekly reports.</p>
             <ul><li>Process mapping with your team</li><li>n8n workflows with error handling</li><li>AI steps with human checkpoints</li><li>Docs + video walkthrough</li></ul>
           </article>
           <article class="offer">
             <h3>Bots for Everything</h3>
             <p class="price">from <b>$1,200</b></p>
-            <p>Telegram, WhatsApp, Discord, AI support, scraping and monitoring bots: if your team does it twice, a bot should do it.</p>
+            <p>I build bots for Telegram, WhatsApp and Discord to handle bookings, support and alerts.</p>
             <ul><li>Any platform with an API or a web page</li><li>Payments, bookings, alerts, support</li><li>Deployed on a server you control</li><li>Monitoring &amp; auto-restart</li></ul>
             <a class="more" href="#bots">See what bots can do →</a>
           </article>
           <article class="offer offer--trade">
             <h3>Trading Bots</h3>
             <p class="price">from <b>$2,000</b></p>
-            <p>Rule-based bots for Binance spot &amp; futures: your strategy, coded with position sizing, stop logic and a Telegram control panel.</p>
+            <p>I code your Binance spot or futures strategy with position sizing, stop rules and a Telegram control panel.</p>
             <ul><li>Your rules, backtest-ready</li><li>Risk limits &amp; kill switch</li><li>Telegram controls &amp; alerts</li><li>24/7 on a VPS with systemd</li></ul>
             <p class="fine">I build and deploy the tooling. I don't give trading advice or promise returns.</p>
           </article>
@@ -163,9 +215,8 @@
 
     <section class="section" id="bots">
       <div class="wrap">
-        <p class="kicker">// bots for everything</p>
-        <h2>If you do it twice, a bot should do it.</h2>
-        <p class="sub">Tell me the job. I'll build the bot, host it, and hand you the keys.</p>
+        <h2><span class="index" aria-hidden="true">02</span>Bots</h2>
+        <p class="sub">I build and deploy each bot on accounts you own.</p>
         <div class="bots">
           <article class="bot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg><h3>Telegram bots</h3><p>Control panels, alerts, payments, support desks and group tools.</p></article>
           <article class="bot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.7A8.5 8.5 0 1 1 21 11.5z"/></svg><h3>WhatsApp bots</h3><p>Orders, bookings and instant answers to the questions customers always ask.</p></article>
@@ -183,20 +234,19 @@
 
     <section class="section section--alt" id="work">
       <div class="wrap">
-        <p class="kicker">// selected work</p>
-        <h2>Machines already in the wild.</h2>
+        <h2><span class="index" aria-hidden="true">03</span>Selected work</h2>
         <div class="work">
           <article class="case">
             <p class="case__type">Lead generation · Real estate</p>
             <h3>Dubai Leads System</h3>
-            <p>End-to-end lead machine for Dubai real estate: Google Maps scraping, normalization and dedupe, Claude enrichment with personalized copy, orchestrated by n8n into HubSpot and Google Sheets.</p>
+            <p>A Python pipeline cleans Google Maps listings, removes duplicates and enriches them with Claude. An n8n workflow sends the results to HubSpot and Google Sheets.</p>
             <p class="chips"><span>Python</span><span>Claude API</span><span>n8n</span><span>HubSpot</span></p>
             <a class="more" href="https://github.com/aymanaghi/dubai-leads-system">Landing page repo →</a>
           </article>
           <article class="case">
             <p class="case__type">Google Business Profile · Restaurant</p>
             <h3>Cake n Steak</h3>
-            <p>Ongoing management of the Google Maps profile for a desserts &amp; grill spot: listing details, photos and updates that turn "near me" searches into visits.</p>
+            <p>I keep the restaurant’s Google Maps listing up to date with photos, offers and accurate business details.</p>
             <p class="chips"><span>Google Business Profile</span><span>Local SEO</span></p>
             <a class="more" href="https://maps.app.goo.gl/ZfuZhcBE9DVoauRdA">View on Google Maps →</a>
           </article>
@@ -215,20 +265,21 @@
           </article>
           <article class="case">
             <p class="case__type">Web platform · Automotive, Germany</p>
-            <h3>Car-Import Platform <em>(in progress)</em></h3>
-            <p>Next.js + TypeScript platform for a German dealership importing cars from Korea: live listings from a marketplace API, EUR price calculator, inspection booking, admin panel.</p>
+            <h3>K-Imports</h3>
+            <p>Buyers can browse Korean listings, estimate import costs in euros and book an inspection. The dealer manages inventory in a custom dashboard.</p>
             <p class="chips"><span>Next.js</span><span>TypeScript</span><span>Tailwind</span><span>API integration</span></p>
+            <a class="more" href="portfolio/#case-provider-switch">Read the case study →</a>
           </article>
           <article class="case">
             <p class="case__type">Trading automation</p>
             <h3>Binance Futures Bot</h3>
-            <p>EMA/RSI strategy bot with Telegram controls, running as a systemd service on a Hetzner VPS: start, stop and check positions from your phone.</p>
+            <p>I built an EMA/RSI bot with Telegram controls for starting and stopping the service and checking positions.</p>
             <p class="chips"><span>Python</span><span>Binance API</span><span>Telegram</span><span>Linux</span></p>
           </article>
           <article class="case">
             <p class="case__type">Marketplace bot</p>
             <h3>RustBot</h3>
-            <p>Telegram control panel for Steam: live Rust-skin inventory with market prices, send, accept or cancel trades, one-tap auto-accept.</p>
+            <p>A Telegram dashboard for checking Steam inventory prices, sending offers and managing trades.</p>
             <p class="chips"><span>Python</span><span>Telegram</span><span>Steam</span></p>
             <a class="more" href="https://github.com/aymanaghi/rustbot">Source →</a>
           </article>
@@ -240,7 +291,7 @@
           </article>
           <article class="case case--cta">
             <p class="case__type">Your business</p>
-            <h3>You're next.</h3>
+            <h3>Your project</h3>
             <p>Tell me what's slowing you down and I'll map the fastest fix on a free 30-minute call.</p>
             <a class="btn" href="#brief">Book a free audit</a>
           </article>
@@ -251,60 +302,68 @@
 
     <section class="section" id="process">
       <div class="wrap">
-        <p class="kicker">// how it works</p>
-        <h2>From "this eats our week" to running on its own.</h2>
+        <h2><span class="index" aria-hidden="true">04</span>How it works</h2>
         <ol class="steps">
           <li><span>01</span><h3>Free audit call</h3><p>30 minutes. We look at your Google presence, your ads and where the hours go, and pick what to fix first.</p></li>
           <li><span>02</span><h3>Fixed-price proposal</h3><p>Scope, timeline and one price in writing within 48 hours. No surprises.</p></li>
           <li><span>03</span><h3>Build with weekly demos</h3><p>You see it working every week, on your real data, before anything goes live.</p></li>
           <li><span>04</span><h3>Launch &amp; handover</h3><p>Docs, a video walkthrough and access to everything. Optional monthly care after.</p></li>
         </ol>
+        <details class="process-extra"><summary>Common problems I solve</summary>
+        <div class="pain">
+          <article><h3>Invisible on Google Maps</h3><p>People search "near me", find a competitor with better photos and more reviews, and call them instead.</p></article>
+          <article><h3>Ads that burn money</h3><p>Clicks with no tracking, and leads that sit in an inbox until they've already bought elsewhere.</p></article>
+          <article><h3>Lead research by hand</h3><p>Someone scrolls maps and directories, copies rows into a sheet, and it's stale by Friday.</p></article>
+          <article><h3>Copy-paste all day</h3><p>Forms, CRM, spreadsheets and chats that don't talk to each other, glued together by people.</p></article>
+        </div>
+        </details>
+        <details class="process-extra"><summary>Platforms and tools</summary>
+      <div class="stack" aria-label="Platforms and tools">
+        <span>Google Business Profile</span><span>Google Ads</span><span>Meta Ads</span><span>n8n</span><span>Claude API</span><span>Python</span><span>Telegram</span><span>WhatsApp</span><span>Discord</span><span>Google Sheets</span><span>HubSpot</span><span>Binance API</span><span>Solana</span><span>Linux</span>
+      </div>
+        </details>
       </div>
     </section>
 
-    <section class="section section--alt">
+    <section class="section section--alt" id="about">
       <div class="wrap about">
-        <img src="assets/stinger.png" width="160" height="160" alt="Stinger, the pixel bee mascot" />
+        <img src="portfolio/assets/img/stinger.png" width="180" height="180" loading="lazy" alt="Stinger in white dots with a red dot over the i">
         <div>
-          <p class="kicker">// who's building it</p>
-          <h2>Hi, I'm Ayman. Most people call me Stinger.</h2>
-          <p>I'm based in Lebanon and work remotely with businesses everywhere. Before code I ran hotel operations, so I've been the person drowning in manual work. Now I fix both ends of it: Google profiles and ads that bring customers in, and bots and AI workflows that handle everything after, deployed on Linux servers that don't sleep.</p>
-          <p>You work with me directly: no account managers, no handoffs, one person who understands both the business problem and the code.</p>
-          <p class="links"><a href="https://t.me/Stingerr961">Telegram</a> · <a href="https://github.com/aymanaghi">GitHub</a> · <a href="https://linkedin.com/in/ayman-naghi-832b33231">LinkedIn</a> · <a href="https://x.com/aymanaghi">X</a></p>
+          <h2><span class="index" aria-hidden="true">05</span>About me</h2>
+          <p>I’m Ayman, a Lebanese developer who goes by Stinger. Before I started writing software, I ran hotel operations. That’s where I first saw how much time teams spend on repetitive tasks.</p>
+          <p>Now I build the integrations that handle those steps. You work with me directly from the first call to launch.</p>
+          <p class="links"><a href="portfolio/">Portfolio ↗</a> · <a href="https://t.me/Stingerr961">Telegram</a> · <a href="https://github.com/aymanaghi">GitHub</a> · <a href="https://linkedin.com/in/ayman-naghi-832b33231">LinkedIn</a> · <a href="https://x.com/aymanaghi">X</a></p>
         </div>
       </div>
     </section>
 
     <section class="section" id="payments">
       <div class="wrap">
-        <p class="kicker">// payments</p>
-        <h2>Pay your way. Crypto welcome.</h2>
+        <h2><span class="index" aria-hidden="true">06</span>Payments</h2>
         <p class="sub">Invoices are in USD. Pay them in stablecoins, SOL, BTC or ETH, through Binance Pay, or with Whish in Lebanon.</p>
         <div class="pay" id="payList">
           <noscript><p>Payment details are on your invoice, or ask me on <a href="https://t.me/Stingerr961">Telegram</a>.</p></noscript>
         </div>
-        <p class="pay__warn"><b>Before you send:</b> match the network exactly (USDT on TRC-20 is not USDT on Ethereum), and for large amounts send a small test first. Every address here also appears on your invoice.</p>
+        <p class="pay__warn"><b>Before you send</b>, match the network exactly (USDT on TRC-20 is not USDT on Ethereum), and for large amounts send a small test first. Every address here also appears on your invoice.</p>
       </div>
     </section>
 
     <section class="section section--alt" id="faq">
       <div class="wrap faq">
-        <p class="kicker">// questions</p>
-        <h2>Before you ask.</h2>
+        <h2><span class="index" aria-hidden="true">07</span>FAQ</h2>
         <details><summary>Do you work with the tools we already use?</summary><p>Usually, yes. If it has an API, a webhook, a spreadsheet export or even just a web page, I can connect it. We confirm this on the audit call before you pay anything.</p></details>
         <details><summary>Who owns the accounts, ads and code?</summary><p>You do. Your Google profile, ad accounts, servers and code stay in your name. I work with manager access and hand over the full source plus documentation.</p></details>
         <details><summary>Is ad spend included in the ads price?</summary><p>No. You pay Google and Meta directly from your own ad account, so every dollar of spend is visible to you. My monthly fee covers setup, tracking and management.</p></details>
-        <details><summary>How do payments work?</summary><p>Fixed-price builds are paid half upfront and half on delivery; monthly services are billed at the start of each month. You can pay in USDT, USDC, SOL, BTC, ETH, through Binance Pay, or with Whish.</p></details>
+        <details><summary>How do payments work?</summary><p>Fixed-price builds are paid half upfront and half on delivery. Monthly services are billed at the start of each month. You can pay in USDT, USDC, SOL, BTC, ETH, through Binance Pay, or with Whish.</p></details>
         <details><summary>What if something breaks after launch?</summary><p>Bugs in what I built are fixed free for 30 days after launch. After that, the care plan covers monitoring and fixes, or I quote one-off changes.</p></details>
-        <details><summary>Can you guarantee trading profits?</summary><p>No, and be wary of anyone who does. I build reliable execution and risk tooling around your strategy; the strategy and the risk stay yours.</p></details>
+        <details><summary>Can you guarantee trading profits?</summary><p>No, and be wary of anyone who does. I build reliable execution and risk tooling around your strategy. The strategy and the risk stay yours.</p></details>
       </div>
     </section>
 
     <section class="section" id="brief">
       <div class="wrap brief">
         <div>
-          <p class="kicker">// let's talk</p>
-          <h2>Tell me what's eating your week.</h2>
+          <h2><span class="index" aria-hidden="true">08</span>Book a free audit</h2>
           <p>Send a short brief and I'll reply within 24 hours with times for a free 30-minute audit call.</p>
           <div class="contact">
             <a class="chip" href="https://t.me/Stingerr961"><span>Telegram</span>@Stingerr961</a>
@@ -349,14 +408,14 @@
     <p class="qr__hint">Scan with your wallet app. Check the network before sending.</p>
   </dialog>
 
-  <footer class="foot">
+  <footer class="site-footer">
     <div class="wrap foot__inner">
-      <p><img src="assets/stinger.png" width="24" height="24" alt="" /> Stinger Automation · Ayman Naghi</p>
-      <p><a href="https://t.me/Stingerr961">Telegram</a> · <a href="https://github.com/aymanaghi">GitHub</a> · <a href="https://linkedin.com/in/ayman-naghi-832b33231">LinkedIn</a> · <a href="https://x.com/aymanaghi">X</a></p>
+      <p><a class="brand" href="#top"><img src="portfolio/assets/img/thinkpad.svg" width="32" height="25" alt=""> stinger_</a></p>
+      <p><a href="portfolio/">Portfolio ↗</a> · <a href="https://t.me/Stingerr961">Telegram</a> · <a href="https://github.com/aymanaghi">GitHub</a> · <a href="https://linkedin.com/in/ayman-naghi-832b33231">LinkedIn</a> · <a href="https://x.com/aymanaghi">X</a></p>
     </div>
   </footer>
 
   <script src="assets/js/qrcode.js" defer></script>
-  <script src="main.js" defer></script>
+  <script src="main.js?v=0799f96f" defer></script>
 </body>
 </html>
