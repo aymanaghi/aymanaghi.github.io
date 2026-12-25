@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="86" height="66" viewBox="0 0 86 66" role="img" aria-labelledby="name">
+  <title id="name">Fedora Linux on a ThinkPad</title>
+  <g stroke="#89929c" stroke-width="2" stroke-linejoin="round">
+    <rect x="11" y="3" width="64" height="41" rx="3" fill="#14171b"/>
+    <path d="M11 44h64l9 15v2l-3 2H5l-3-2v-2Z" fill="#24282e"/>
+    <path d="M3 59h80"/>
+  </g>
+  <path d="m23 17 7 6-7 6m12 0h9" fill="none" stroke="#f0f3f6" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18 48h18m14 0h18m-53 4h21m14 0h21" stroke="#a3aab3" stroke-width="2" stroke-dasharray="4 2"/>
+  <path d="M35 56h16" stroke="#89929c" stroke-width="1.8"/>
+  <circle cx="43" cy="50" r="3.7" fill="#ff4338"/>
+</svg>

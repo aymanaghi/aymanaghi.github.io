@@ -8,14 +8,14 @@
 <meta name="author" content="Ayman Naghi">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://aymanaghi.github.io/portfolio/">
-<meta name="theme-color" content="#0A0E14">
+<meta name="theme-color" content="#0c0c0d">
 
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Ayman Naghi — Engineering Portfolio">
 <meta property="og:title" content="Ayman Naghi — Python Developer &amp; Automation Engineer">
 <meta property="og:description" content="Backend and API integrations, AI workflow automation, web scraping and Next.js apps. Available for remote work in Germany, the UAE, Lebanon and Georgia.">
 <meta property="og:url" content="https://aymanaghi.github.io/portfolio/">
-<meta property="og:image" content="https://aymanaghi.github.io/portfolio/assets/img/og-ayman-naghi.png">
+<meta property="og:image" content="https://aymanaghi.github.io/portfolio/assets/img/stinger-portfolio.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Ayman Naghi — Python Developer and Automation Engineer, engineering portfolio">
@@ -25,11 +25,17 @@
 <meta name="twitter:site" content="@aymanaghi">
 <meta name="twitter:title" content="Ayman Naghi — Python Developer &amp; Automation Engineer">
 <meta name="twitter:description" content="Backend and API integrations, AI workflow automation, web scraping and Next.js apps. Open to remote roles.">
-<meta name="twitter:image" content="https://aymanaghi.github.io/portfolio/assets/img/og-ayman-naghi.png">
+<meta name="twitter:image" content="https://aymanaghi.github.io/portfolio/assets/img/stinger-portfolio.png">
 
 <link rel="icon" type="image/png" sizes="96x96" href="assets/img/favicon-96.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/GeistMono-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+  try {
+    if (localStorage.getItem('stinger.theme') === 'light') document.documentElement.dataset.theme = 'light';
+  } catch {}
+</script>
 <link rel="stylesheet" href="assets/portfolio.css">
 
 <script type="application/ld+json">
@@ -47,7 +53,7 @@
     "jobTitle": "Automation Engineer and Python Developer",
     "description": "Remote Python developer and automation engineer specialising in backend and API integrations, AI workflow automation with n8n and LLM APIs, web scraping, Telegram bots and Next.js web applications.",
     "url": "https://aymanaghi.github.io/portfolio/",
-    "image": "https://aymanaghi.github.io/portfolio/assets/img/ayman-naghi-avatar.webp",
+    "image": "https://aymanaghi.github.io/portfolio/assets/img/stinger.png",
     "email": "mailto:naghiayman@gmail.com",
     "telephone": "+96171805806",
     "homeLocation": {"@type": "Country", "name": "Lebanon"},
@@ -85,20 +91,27 @@
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Ayman Naghi — back to top">
-      <img src="assets/img/favicon-96.png" alt="" width="32" height="32">
-      <span>Ayman Naghi<small>Automation · Python · APIs</small></span>
+      <img src="assets/img/thinkpad.svg" alt="" width="34" height="26">
+      <span>stinger_</span>
     </a>
-    <nav aria-label="Sections">
+    <nav id="sections" aria-label="Sections">
       <ul>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#cases">Case studies</a></li>
-        <li><a href="#education">Certifications</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#education">Education</a></li>
       </ul>
     </nav>
-    <a class="btn primary sm" href="#contact">Hire me</a>
+    <div class="nav-actions">
+      <button id="theme" class="icon-btn" type="button" aria-label="Light mode" aria-pressed="false" title="Toggle light mode" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path fill="currentColor" stroke="none" d="M12 3.5a8.5 8.5 0 0 0 0 17Z"/></svg>
+      </button>
+      <a class="btn sm" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      <button id="menu" class="icon-btn" type="button" aria-expanded="false" aria-controls="sections" aria-label="Navigation menu" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9h18"/><path d="M3 15h18"/></svg>
+      </button>
+    </div>
   </div>
 </header>
 
@@ -108,12 +121,36 @@
 <section class="hero" id="top" aria-labelledby="hero-title">
   <div class="wrap">
     <div class="hero-grid">
-      <div>
-        <span class="avail"><i></i>Available for remote work · Germany · UAE · Lebanon · Georgia</span>
-        <h1 id="hero-title">Ayman Naghi</h1>
-        <p class="roles"><span>Automation Engineer</span><span>Python Developer</span><span>Backend &amp; API Integrations</span></p>
-        <p class="intro">I build software that connects systems and removes manual work: Python services and bots, REST and webhook integrations, n8n and LLM-powered workflows, scrapers and data pipelines, and the Next.js applications people use on top of them.</p>
-        <p class="intro">I've delivered production work for clients in <a class="lnk" href="#k-imports-vehicle-import-platform">Germany</a>, <a class="lnk" href="#gtg-real-estate-crm">the UAE</a> and <a class="lnk" href="#telegram-bots-and-integrations">Lebanon</a>, and I'm available for remote projects and collaborations in Georgia (Tbilisi).</p>
+      <div class="prompt"><span class="trackpoint" aria-hidden="true"></span>stinger@fedora:~$ whoami</div>
+      <div class="identity">
+        <h1 id="hero-title"><span>Ayman Naghi</span>
+          <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 280 28" aria-hidden="true" focusable="false">
+            <defs>
+              <!-- Dot grid: 4 units between centers, round caps form each dot. -->
+              <path id="A" d="M4 0h0M8 0h0M12 0h0 M0 4h0M16 4h0 M0 8h0M16 8h0 M0 12h0M4 12h0M8 12h0M12 12h0M16 12h0 M0 16h0M16 16h0 M0 20h0M16 20h0 M0 24h0M16 24h0"/>
+              <path id="Y" d="M0 0h0M16 0h0 M0 4h0M16 4h0 M4 8h0M12 8h0 M8 12h0 M8 16h0 M8 20h0 M8 24h0"/>
+              <path id="M" d="M0 0h0M16 0h0 M0 4h0M4 4h0M12 4h0M16 4h0 M0 8h0M8 8h0M16 8h0 M0 12h0M8 12h0M16 12h0 M0 16h0M16 16h0 M0 20h0M16 20h0 M0 24h0M16 24h0"/>
+              <path id="N" d="M0 0h0M16 0h0 M0 4h0M4 4h0M16 4h0 M0 8h0M4 8h0M16 8h0 M0 12h0M8 12h0M16 12h0 M0 16h0M12 16h0M16 16h0 M0 20h0M12 20h0M16 20h0 M0 24h0M16 24h0"/>
+              <path id="G" d="M4 0h0M8 0h0M12 0h0 M0 4h0M16 4h0 M0 8h0 M0 12h0M8 12h0M12 12h0M16 12h0 M0 16h0M16 16h0 M0 20h0M16 20h0 M4 24h0M8 24h0M12 24h0"/>
+              <path id="H" d="M0 0h0M16 0h0 M0 4h0M16 4h0 M0 8h0M16 8h0 M0 12h0M4 12h0M8 12h0M12 12h0M16 12h0 M0 16h0M16 16h0 M0 20h0M16 20h0 M0 24h0M16 24h0"/>
+              <path id="I" d="M0 0h0M4 0h0M8 0h0 M4 4h0 M4 8h0 M4 12h0 M4 16h0 M4 20h0 M0 24h0M4 24h0M8 24h0"/>
+            </defs>
+            <g transform="translate(2 2)" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3.55">
+              <use xlink:href="#A" x="0"/>
+              <use xlink:href="#Y" x="28"/>
+              <use xlink:href="#M" x="56"/>
+              <use xlink:href="#A" x="84"/>
+              <use xlink:href="#N" x="112"/>
+              <use xlink:href="#N" x="156"/>
+              <use xlink:href="#A" x="184"/>
+              <use xlink:href="#G" x="212"/>
+              <use xlink:href="#H" x="240"/>
+              <use xlink:href="#I" x="268"/>
+            </g>
+          </svg>
+        </h1>
+        <p class="roles">Python developer &amp; automation engineer</p>
+        <p class="intro">I’m a Lebanese developer building <a class="lnk" href="https://syncmotors.net/" target="_blank" rel="noopener">SyncMotors</a>, a vehicle data API for dealerships. I also build Telegram bots and automate day-to-day work for small teams.</p>
         <p class="print-only mono" style="margin-top:6px;font-size:8.4pt">naghiayman@gmail.com · +961 71 805 806 · github.com/aymanaghi · linkedin.com/in/ayman-naghi-stinger961 · aymanaghi.github.io/portfolio</p>
         <div class="cta">
           <a class="btn primary" href="mailto:naghiayman@gmail.com?subject=Role%20%2F%20project%20enquiry">
@@ -126,9 +163,19 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg>CV (PDF)</button>
         </div>
       </div>
-
-      <aside class="idcard" aria-label="Profile summary">
-        <div class="pic"><img src="assets/img/ayman-naghi-avatar.webp" width="480" height="480" alt="Ayman Naghi's pixel-art avatar with his flying-bee logo"></div>
+      <a class="dial" href="https://github.com/aymanaghi" aria-label="Stinger on GitHub" target="_blank" rel="noopener">
+        <img src="assets/img/stinger.png" width="1254" height="1254" alt="Stinger in white dots with a red dot over the i">
+        <svg viewBox="0 0 260 260" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round">
+          <circle cx="130" cy="130" r="124" pathLength="60" stroke-dasharray=".01 .99" stroke-width="3"/>
+          <circle cx="130" cy="130" r="124" pathLength="12" stroke-dasharray=".01 .99" stroke-width="5"/>
+          <circle id="minute" cx="130" cy="6" r="4.6" fill="var(--red)" stroke="none"/>
+        </svg>
+      </a>
+      <a class="clock" href="https://time.is/Beirut" target="_blank" rel="noopener" aria-label="Local time in Beirut">Beirut <time id="beirut">UTC+2/+3</time></a>
+    </div>
+    <details class="profile">
+      <summary><strong>Available for remote work</strong><span>Germany · UAE · Lebanon · Georgia</span><span class="details-label">Profile details</span></summary>
+      <div class="profile-content">
         <dl>
           <dt>Focus</dt><dd><a href="#skills">Python · automation · API integrations</a></dd>
           <dt>Based in</dt><dd><a href="https://www.google.com/maps/place/Lebanon" target="_blank" rel="noopener">Lebanon</a></dd>
@@ -138,36 +185,21 @@
           <dt>Languages</dt><dd><a href="#education">Arabic · English · Russian (studying)</a></dd>
           <dt>Phone</dt><dd><a href="https://wa.me/96171805806" target="_blank" rel="noopener">+961 71 805 806</a></dd>
         </dl>
-      </aside>
-    </div>
-
-    <div class="facts">
-      <a href="#experience"><b>2024 → now</b><span>independent engineering work</span></a>
-      <a href="#projects"><b>3 client countries</b><span>Germany · UAE · Lebanon</span></a>
-      <a href="#k-imports-vehicle-import-platform"><b>Live in production</b><span>kimports.de, maintained monthly</span></a>
-      <a href="#coverage"><b>+ Tbilisi, Georgia</b><span>open to remote collaboration</span></a>
-    </div>
+        <div class="facts">
+          <a href="#experience"><b>2024 → now</b><span>independent engineering work</span></a>
+          <a href="#projects"><b>3 client countries</b><span>Germany · UAE · Lebanon</span></a>
+          <a href="#k-imports-vehicle-import-platform"><b>Live in production</b><span>k-imports.de, maintained monthly</span></a>
+          <a href="#coverage"><b>+ Tbilisi, Georgia</b><span>open to remote collaboration</span></a>
+        </div>
+      </div>
+    </details>
   </div>
 </section>
 
 <!-- 2 · TECHNICAL SKILLS -->
 <section id="skills" aria-labelledby="skills-title">
   <div class="wrap">
-    <div class="head">
-      <div>
-        <p class="kicker">Technical skills</p>
-        <h2 id="skills-title">What I build with</h2>
-        <p class="lead">Grouped by layer. Each skill links to the project or repository where I've used it, so you can check the work rather than take my word for it.</p>
-      </div>
-    </div>
-
-    <ol class="flow" aria-label="How my systems are usually built">
-      <li><b>01 SOURCES</b><span>REST APIs, webhooks, websites, Google Maps / Places</span></li>
-      <li><b>02 INGEST</b><span>Python services, scrapers, API clients</span></li>
-      <li><b>03 PROCESS</b><span>Normalise, deduplicate, enrich with LLM APIs</span></li>
-      <li><b>04 ORCHESTRATE</b><span>n8n, schedules, systemd services on Linux</span></li>
-      <li><b>05 DELIVER</b><span>Next.js apps, Telegram bots, CRMs, databases</span></li>
-    </ol>
+    <div class="head"><h2 id="skills-title"><span class="index" aria-hidden="true">01</span>Technical skills</h2></div>
 
     <div class="skillgrid">
       <article class="skillcat">
@@ -243,46 +275,52 @@
         </div>
       </article>
     </div>
-    <p class="skills-note">No skill bars or percentages — the projects below are the evidence.</p>
+    <details class="pipeline">
+      <summary>How the tools fit together</summary>
+    <ol class="flow" aria-label="How my systems are usually built">
+      <li><b>01 SOURCES</b><span>REST APIs, webhooks, websites, Google Maps / Places</span></li>
+      <li><b>02 INGEST</b><span>Python services, scrapers, API clients</span></li>
+      <li><b>03 PROCESS</b><span>Normalise, deduplicate, enrich with LLM APIs</span></li>
+      <li><b>04 ORCHESTRATE</b><span>n8n, schedules, systemd services on Linux</span></li>
+      <li><b>05 DELIVER</b><span>Next.js apps, Telegram bots, CRMs, databases</span></li>
+    </ol>
+    </details>
   </div>
 </section>
 
 <!-- 3 · SELECTED ENGINEERING PROJECTS -->
 <section id="projects" aria-labelledby="projects-title">
   <div class="wrap">
-    <div class="head">
-      <div>
-        <p class="kicker">Selected engineering projects</p>
-        <h2 id="projects-title">Complete systems, integrated and running</h2>
-        <p class="lead">Five projects that show the full range: external APIs, data pipelines, multilingual web apps, bots and databases. Each one lists what problem it solves, what I built and where it stands today.</p>
-      </div>
-    </div>
+    <div class="head"><h2 id="projects-title"><span class="index" aria-hidden="true">02</span>Selected projects</h2></div>
 
     <div class="projects">
 
       <article class="project" id="k-imports-vehicle-import-platform">
         <div>
           <div class="meta"><span class="pill live">Live in production</span><span class="pill">Client · Germany</span></div>
-          <h3><a href="https://kimports.de" target="_blank" rel="noopener">K-Imports — vehicle import platform</a></h3>
+          <h3><a href="https://k-imports.de" target="_blank" rel="noopener">K-Imports — vehicle import platform</a></h3>
           <p class="sum">Web platform for a German dealership that imports cars from South Korea.</p>
           <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span><span>REST APIs</span><span>Node.js</span></div>
           <div class="links">
-            <a class="btn sm primary" href="https://kimports.de" target="_blank" rel="noopener">Visit kimports.de ↗</a>
+            <a class="btn sm primary" href="https://k-imports.de" target="_blank" rel="noopener">Visit k-imports.de ↗</a>
             <a class="btn sm" href="#case-provider-switch">Read the case study</a>
           </div>
         </div>
-        <dl>
-          <div><dt>Problem</dt><dd>German buyers browsing Korean listings had no clear landed price in euros and no simple way to arrange an inspection before buying.</dd></div>
-          <div><dt>My contribution</dt><dd><ul>
-            <li>Built the Next.js + TypeScript application and its API routes</li>
-            <li>Integrated external vehicle-data APIs behind a provider-agnostic adapter</li>
-            <li>EUR import-price calculator and €89 inspection booking with PayPal / bank-transfer checkout</li>
-            <li>Admin dashboard designed for a non-technical owner</li>
-            <li>German and English localization</li>
-          </ul></dd></div>
-          <div><dt>Architecture</dt><dd><div class="arch" aria-label="Architecture"><span>Vehicle-data API</span><i>→</i><span>Provider adapter (env-selected)</span><i>→</i><span>Next.js API routes</span><i>→</i><span>Catalog · price calculator · booking</span><i>→</i><span>Admin dashboard</span></div></dd></div>
-          <div><dt>Status</dt><dd>Live at kimports.de on the client's hosting. I maintain it monthly, alongside the client's Google Ads and Google Business Profile.</dd></div>
-        </dl>
+        <details class="notes">
+          <summary>Engineering notes<span class="sr-only"> for K-Imports</span></summary>
+          <dl>
+            <div><dt>Problem</dt><dd>German buyers browsing Korean listings had no clear landed price in euros and no simple way to arrange an inspection before buying.</dd></div>
+            <div><dt>My contribution</dt><dd><ul>
+              <li>Built the Next.js + TypeScript application and its API routes</li>
+              <li>Integrated external vehicle-data APIs behind a provider-agnostic adapter</li>
+              <li>EUR import-price calculator and €89 inspection booking with PayPal / bank-transfer checkout</li>
+              <li>Admin dashboard designed for a non-technical owner</li>
+              <li>German and English localization</li>
+            </ul></dd></div>
+            <div><dt>Architecture</dt><dd><div class="arch" aria-label="Architecture"><span>Vehicle-data API</span><i>→</i><span>Provider adapter (env-selected)</span><i>→</i><span>Next.js API routes</span><i>→</i><span>Catalog · price calculator · booking</span><i>→</i><span>Admin dashboard</span></div></dd></div>
+            <div><dt>Status</dt><dd>Live at k-imports.de on the client's hosting. I maintain it monthly, alongside the client's Google Ads and Google Business Profile.</dd></div>
+          </dl>
+        </details>
       </article>
 
       <article class="project" id="dubai-leads-system">
@@ -296,17 +334,20 @@
             <a class="btn sm" href="#case-lead-pipeline">Read the case study</a>
           </div>
         </div>
-        <dl>
-          <div><dt>Problem</dt><dd>Prospect research was manual: copying businesses from maps into spreadsheets, with duplicates, inconsistent formats and stale data.</dd></div>
-          <div><dt>My contribution</dt><dd><ul>
-            <li>Python scrapers for Google Maps business data</li>
-            <li>Normalization and deduplication before anything reaches the CRM</li>
-            <li>Claude API enrichment and personalised outreach copy</li>
-            <li>n8n orchestration with output to HubSpot and Google Sheets</li>
-          </ul></dd></div>
-          <div><dt>Workflow</dt><dd><div class="arch" aria-label="Workflow"><span>Maps / Places</span><i>→</i><span>Python scraper</span><i>→</i><span>Normalize</span><i>→</i><span>Dedupe</span><i>→</i><span>Claude enrichment</span><i>→</i><span>n8n</span><i>→</i><span>HubSpot · Sheets</span></div></dd></div>
-          <div><dt>Status</dt><dd>Pipeline built. The public repository holds the project's Next.js landing page.</dd></div>
-        </dl>
+        <details class="notes">
+          <summary>Engineering notes<span class="sr-only"> for Dubai Leads System</span></summary>
+          <dl>
+            <div><dt>Problem</dt><dd>Prospect research was manual: copying businesses from maps into spreadsheets, with duplicates, inconsistent formats and stale data.</dd></div>
+            <div><dt>My contribution</dt><dd><ul>
+              <li>Python scrapers for Google Maps business data</li>
+              <li>Normalization and deduplication before anything reaches the CRM</li>
+              <li>Claude API enrichment and personalised outreach copy</li>
+              <li>n8n orchestration with output to HubSpot and Google Sheets</li>
+            </ul></dd></div>
+            <div><dt>Workflow</dt><dd><div class="arch" aria-label="Workflow"><span>Maps / Places</span><i>→</i><span>Python scraper</span><i>→</i><span>Normalize</span><i>→</i><span>Dedupe</span><i>→</i><span>Claude enrichment</span><i>→</i><span>n8n</span><i>→</i><span>HubSpot · Sheets</span></div></dd></div>
+            <div><dt>Status</dt><dd>Pipeline built. The public repository holds the project's Next.js landing page.</dd></div>
+          </dl>
+        </details>
       </article>
 
       <article class="project" id="gtg-real-estate-crm">
@@ -320,17 +361,20 @@
             <a class="btn sm" href="#case-multilingual-crm">Read the case study</a>
           </div>
         </div>
-        <dl>
-          <div><dt>Problem</dt><dd>Leads, listings and agent commissions lived in scattered tools, and the agency needed to reach English-, Arabic- and Russian-speaking clients.</dd></div>
-          <div><dt>My contribution</dt><dd><ul>
-            <li>Next.js front end in English, Arabic (right-to-left) and Russian</li>
-            <li>Supabase for authentication and data</li>
-            <li>CRM modules: lead management, listings, agents and commissions, landlords and tenants</li>
-            <li>Branding matched to the agency's black-and-gold brochure</li>
-          </ul></dd></div>
-          <div><dt>Architecture</dt><dd><div class="arch" aria-label="Architecture"><span>Next.js (EN · AR RTL · RU)</span><i>→</i><span>Supabase auth + database</span><i>→</i><span>Leads · listings · agents · tenants</span><i>→</i><span>GitHub Actions demo deploy</span></div></dd></div>
-          <div><dt>Status</dt><dd>In active development. A demo is deployed through GitHub Actions for review by the agency before production rollout.</dd></div>
-        </dl>
+        <details class="notes">
+          <summary>Engineering notes<span class="sr-only"> for GTG Real Estate</span></summary>
+          <dl>
+            <div><dt>Problem</dt><dd>Leads, listings and agent commissions lived in scattered tools, and the agency needed to reach English-, Arabic- and Russian-speaking clients.</dd></div>
+            <div><dt>My contribution</dt><dd><ul>
+              <li>Next.js front end in English, Arabic (right-to-left) and Russian</li>
+              <li>Supabase for authentication and data</li>
+              <li>CRM modules: lead management, listings, agents and commissions, landlords and tenants</li>
+              <li>Branding matched to the agency's black-and-gold brochure</li>
+            </ul></dd></div>
+            <div><dt>Architecture</dt><dd><div class="arch" aria-label="Architecture"><span>Next.js (EN · AR RTL · RU)</span><i>→</i><span>Supabase auth + database</span><i>→</i><span>Leads · listings · agents · tenants</span><i>→</i><span>GitHub Actions demo deploy</span></div></dd></div>
+            <div><dt>Status</dt><dd>In active development. A demo is deployed through GitHub Actions for review by the agency before production rollout.</dd></div>
+          </dl>
+        </details>
       </article>
 
       <article class="project" id="telegram-bots-and-integrations">
@@ -345,18 +389,21 @@
             <a class="btn sm" href="https://github.com/aymanaghi/turkish-house" target="_blank" rel="noopener">Menu Mini App ↗</a>
           </div>
         </div>
-        <dl>
-          <div><dt>Problem</dt><dd>Small teams need quick, reliable interfaces to their data and services without building a full app.</dd></div>
-          <div><dt>What I've built</dt><dd><ul>
-            <li><b>Crypto payments</b> in a client's bot: self-custody USDT (Tron, BSC, Solana) and SOL</li>
-            <li><b>Expense tracker</b>: Claude API categorises spending, Google Sheets stores it, runs on a VPS</li>
-            <li><b>Lead finder</b>: Google Places API search, presence scoring, SQLite tracking, CSV export</li>
-            <li><b>Binance futures bot</b>: EMA/RSI rules, risk limits, Telegram controls, systemd on Hetzner</li>
-            <li><b>Restaurant menu Mini App</b>, <b>RustBot</b> (Steam trading) and <b>HireBee</b> (job search)</li>
-          </ul></dd></div>
-          <div><dt>Architecture</dt><dd><div class="arch" aria-label="Architecture"><span>Telegram / Mini App</span><i>→</i><span>Python handlers</span><i>→</i><span>External APIs (Places · Binance · Claude · Steam)</span><i>→</i><span>SQLite · Sheets</span><i>→</i><span>systemd / auto-restart</span></div></dd></div>
-          <div><dt>Status</dt><dd>The restaurant Mini App is live and the expense tracker runs 24/7. The trading bot is paused, and the others are in use or in testing.</dd></div>
-        </dl>
+        <details class="notes">
+          <summary>Engineering notes<span class="sr-only"> for Telegram bots &amp; integrations</span></summary>
+          <dl>
+            <div><dt>Problem</dt><dd>Small teams need quick, reliable interfaces to their data and services without building a full app.</dd></div>
+            <div><dt>What I've built</dt><dd><ul>
+              <li><b>Crypto payments</b> in a client's bot: self-custody USDT (Tron, BSC, Solana) and SOL</li>
+              <li><b>Expense tracker</b>: Claude API categorises spending, Google Sheets stores it, runs on a VPS</li>
+              <li><b>Lead finder</b>: Google Places API search, presence scoring, SQLite tracking, CSV export</li>
+              <li><b>Binance futures bot</b>: EMA/RSI rules, risk limits, Telegram controls, systemd on Hetzner</li>
+              <li><b>Restaurant menu Mini App</b>, <b>RustBot</b> (Steam trading) and <b>HireBee</b> (job search)</li>
+            </ul></dd></div>
+            <div><dt>Architecture</dt><dd><div class="arch" aria-label="Architecture"><span>Telegram / Mini App</span><i>→</i><span>Python handlers</span><i>→</i><span>External APIs (Places · Binance · Claude · Steam)</span><i>→</i><span>SQLite · Sheets</span><i>→</i><span>systemd / auto-restart</span></div></dd></div>
+            <div><dt>Status</dt><dd>The restaurant Mini App is live and the expense tracker runs 24/7. The trading bot is paused, and the others are in use or in testing.</dd></div>
+          </dl>
+        </details>
       </article>
 
       <article class="project" id="lebanon-vehicle-database-explorer">
@@ -369,22 +416,25 @@
             <a class="btn sm" href="mailto:naghiayman@gmail.com?subject=Lebanon%20Vehicle%20Database%20Explorer%20%E2%80%94%20demo%20request">Request a demo ✉</a>
           </div>
         </div>
-        <dl>
-          <div><dt>Problem</dt><dd>A large CSV dataset is too slow and unwieldy to search and analyse in spreadsheets.</dd></div>
-          <div><dt>My contribution</dt><dd><ul>
-            <li>Python processing to load large CSV files into MariaDB</li>
-            <li>SQL schema and database optimization for fast queries</li>
-            <li>Streamlit dashboard to search and explore the data</li>
-          </ul></dd></div>
-          <div><dt>Workflow</dt><dd><div class="arch" aria-label="Workflow"><span>Large CSV files</span><i>→</i><span>Python import</span><i>→</i><span>MariaDB (indexed)</span><i>→</i><span>SQL queries</span><i>→</i><span>Streamlit dashboard</span></div></dd></div>
-          <div><dt>Status</dt><dd>Repository not public yet. A walkthrough is available on request.</dd></div>
-        </dl>
+        <details class="notes">
+          <summary>Engineering notes<span class="sr-only"> for Lebanon Vehicle Database Explorer</span></summary>
+          <dl>
+            <div><dt>Problem</dt><dd>A large CSV dataset is too slow and unwieldy to search and analyse in spreadsheets.</dd></div>
+            <div><dt>My contribution</dt><dd><ul>
+              <li>Python processing to load large CSV files into MariaDB</li>
+              <li>SQL schema and database optimization for fast queries</li>
+              <li>Streamlit dashboard to search and explore the data</li>
+            </ul></dd></div>
+            <div><dt>Workflow</dt><dd><div class="arch" aria-label="Workflow"><span>Large CSV files</span><i>→</i><span>Python import</span><i>→</i><span>MariaDB (indexed)</span><i>→</i><span>SQL queries</span><i>→</i><span>Streamlit dashboard</span></div></dd></div>
+            <div><dt>Status</dt><dd>Repository not public yet. A walkthrough is available on request.</dd></div>
+          </dl>
+        </details>
       </article>
     </div>
 
     <div class="more" id="more-projects">
       <div class="more-head">
-        <h3>More client &amp; open-source work</h3>
+        <h3>More work</h3>
         <div class="filters" role="group" aria-label="Filter projects">
           <button type="button" aria-pressed="true" data-f="all">All</button>
           <button type="button" aria-pressed="false" data-f="web">Websites</button>
@@ -410,7 +460,7 @@
 <!-- 4 · PROFESSIONAL EXPERIENCE -->
 <section id="experience" aria-labelledby="exp-title">
   <div class="wrap">
-    <div class="head"><div><p class="kicker">Professional experience</p><h2 id="exp-title">Where the skills come from</h2><p class="lead">Independent engineering for clients in three countries, built on an operations background that taught me how businesses actually run.</p></div></div>
+    <div class="head"><h2 id="exp-title"><span class="index" aria-hidden="true">03</span>Experience</h2></div>
 
     <article class="job">
       <p class="when"><b>2024 – Present</b>Remote</p>
@@ -454,7 +504,7 @@
 <!-- 5 · CASE STUDIES -->
 <section id="cases" aria-labelledby="cases-title">
   <div class="wrap">
-    <div class="head"><div><p class="kicker">Case studies</p><h2 id="cases-title">Engineering decisions, in detail</h2><p class="lead">How I approached a specific technical challenge in three of the projects above.</p></div></div>
+    <div class="head"><h2 id="cases-title"><span class="index" aria-hidden="true">04</span>Case studies</h2></div>
     <div class="cases">
       <article class="case" id="case-provider-switch">
         <span class="proj">K-Imports</span>
@@ -484,7 +534,7 @@
 <!-- 6 · HOW I WORK -->
 <section id="how" aria-labelledby="how-title">
   <div class="wrap">
-    <div class="head"><div><p class="kicker">How I work</p><h2 id="how-title">Remote by default, production-minded</h2><p class="lead">Most of my client work is remote, across time zones from Central Europe to the Gulf.</p></div></div>
+    <div class="head"><h2 id="how-title"><span class="index" aria-hidden="true">05</span>How I work</h2></div>
     <div class="practices">
       <a class="practice" href="#case-provider-switch"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h5"/></svg></span><span><b>Documentation and handover</b><span>I keep a handover document in client repositories, updated with every change: setup, decisions and exact commands.</span></span></a>
       <a class="practice" href="https://github.com/aymanaghi/setlib" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></span><span><b>Test before integrating</b><span>I verify new external APIs with small scripts first, run a clean build before every release and unit-test core logic.</span></span></a>
@@ -497,16 +547,16 @@
 <!-- 7 · EDUCATION & CERTIFICATIONS -->
 <section id="education" aria-labelledby="edu-title">
   <div class="wrap">
-    <div class="head"><div><p class="kicker">Education &amp; certifications</p><h2 id="edu-title">Continuous learning</h2></div></div>
+    <div class="head"><h2 id="edu-title"><span class="index" aria-hidden="true">06</span>Education &amp; certifications</h2></div>
     <div class="edu">
       <a class="cert" href="https://www.linkedin.com/feed/update/urn:li:activity:7532086812849221632/" target="_blank" rel="noopener">
-        <span class="pill live" style="align-self:flex-start">Completed</span>
+        <span class="pill live">Completed</span>
         <b>Cybersecurity Fundamentals</b><span>IBM · edX</span><span class="go">View certificate on LinkedIn ↗</span></a>
       <a class="cert" href="#contact">
-        <span class="pill dev" style="align-self:flex-start">Ongoing</span>
-        <b>Russian language studies</b><span>University</span><span class="go">Languages: Arabic · English · Russian →</span></a>
+        <span class="pill dev">Ongoing</span>
+        <b>Russian language studies</b><span>University</span><span class="go">Arabic · English · Russian →</span></a>
       <a class="cert" href="https://github.com/aymanaghi/setlib" target="_blank" rel="noopener">
-        <span class="pill" style="align-self:flex-start">Self-directed</span>
+        <span class="pill">Self-directed</span>
         <b>QA automation &amp; testing</b><span>Unit testing, coverage and test design in C++ and Python</span><span class="go">See SetLib ↗</span></a>
     </div>
   </div>
@@ -517,10 +567,9 @@
   <div class="wrap">
     <div class="contact-box">
       <div>
-        <p class="kicker">Contact</p>
-        <h2 id="contact-title">Need Python, automation or API integration work?</h2>
-        <p>I'm open to remote full-time roles, contracts and project work in automation engineering, Python and backend integrations, AI workflow development and web development. Email is the fastest way to reach me.</p>
-        <div class="cta" style="margin-top:22px">
+        <h2 id="contact-title"><span class="index" aria-hidden="true">07</span>Contact</h2>
+        <p>I’m open to remote roles, contracts and project work. If you have an API to connect or a workflow to automate, email me the details.</p>
+        <div class="cta">
           <a class="btn primary" href="mailto:naghiayman@gmail.com?subject=Role%20%2F%20project%20enquiry">Email me</a>
           <a class="btn" href="https://wa.me/96171805806" target="_blank" rel="noopener">WhatsApp</a>
         </div>
@@ -550,7 +599,7 @@
   <div class="wrap">
     <div class="foot">
       <div class="who">
-        <img src="assets/img/favicon-96.png" alt="" width="44" height="44" loading="lazy">
+        <img src="assets/img/thinkpad.svg" alt="" width="40" height="31" loading="lazy">
         <div><b>Ayman Naghi</b>Automation Engineer · Python Developer · Backend &amp; API Integrations.<br>Remote for Germany, the UAE, Lebanon and Georgia (Tbilisi).</div>
       </div>
       <div><h4>Portfolio</h4><ul><li><a href="#skills">Technical skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#cases">Case studies</a></li></ul></div>
