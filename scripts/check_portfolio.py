@@ -9,6 +9,7 @@ import re
 import sys
 from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import urlsplit
 
 PAGE = Path(sys.argv[1] if len(sys.argv) > 1 else "portfolio/index.html")
 ROOT = PAGE.parent
@@ -92,7 +93,8 @@ css_refs = [f"assets/{u}" for u in re.findall(r"url\(([^)\"']+)\)", css)]
 for ref in p.assets + css_refs:
     if ref.startswith(("http:", "https:", "data:", "mailto:", "#")):
         continue
-    if not (ROOT / ref).is_file():
+    # Cache-busting queries and fragments aren't part of the on-disk filename.
+    if not (ROOT / urlsplit(ref).path).is_file():
         fail(f"missing local file: {ref}")
 
 # 4. SEO metadata
